@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trabook | Travel Agency</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Volkhov:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ HEADER + HERO ============ -->
+  <header class="hero">
+    <nav class="nav container">
+      <a href="#" class="logo">Trabook <img src="images/logo-icon.svg" alt=""></a>
+
+      <input type="checkbox" id="menu-toggle" class="menu-toggle">
+      <label for="menu-toggle" class="menu-btn" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </label>
+
+      <div class="nav-menu">
+        <ul class="nav-links">
+          <li><a href="#">Home</a></li>
+          <li><a href="#things">About</a></li>
+          <li><a href="#deals">Destination</a></li>
+          <li><a href="#vacation">Tour</a></li>
+          <li><a href="#blog">Blog</a></li>
+        </ul>
+        <div class="nav-actions">
+          <a href="#" class="login">Login</a>
+          <a href="#" class="btn btn-primary">Sign up</a>
+        </div>
+      </div>
+    </nav>
+
+    <div class="hero-content container">
+      <div class="hero-text">
+        <h1>Get started your exciting <span class="accent">journey</span> with us.</h1>
+        <p>A Team of experienced tourism professionals will provide you with the best advice and tips for your desire place.</p>
+        <a href="#deals" class="btn btn-outline">Discover Now</a>
+      </div>
+
+      <div class="hero-visual">
+        <img src="images/planes-hero.svg" alt="" class="hero-planes">
+        <div class="hero-circle"></div>
+        <img src="images/hero.png" alt="Happy tourist with a suitcase giving a thumbs up" class="hero-person">
+
+        <div class="float-card card-award">
+          <img src="images/trophy.png" alt="">
+          <span>Best Tour<br>Awards</span>
+        </div>
+        <div class="float-card card-explore">
+          <img src="images/map.png" alt="">
+          <div>
+            <strong>Explore</strong>
+            <small>Every cornar of the world with us</small>
+          </div>
+        </div>
+        <div class="float-card card-review">
+          <img src="images/star.png" alt="">
+          <div>
+            <strong>27K</strong>
+            <small>Customer Reviewd</small>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <form class="search-bar" onsubmit="return false;">
+        <div class="search-field">
+          <label for="location">Location <span class="chev"></span></label>
+          <input id="location" type="text" placeholder="Where are you going">
+        </div>
+        <div class="search-field">
+          <label for="date">Date <span class="chev"></span></label>
+          <input id="date" type="text" placeholder="When you will go">
+        </div>
+        <div class="search-field">
+          <label for="guest">Guest <span class="chev"></span></label>
+          <input id="guest" type="text" placeholder="Number of guest">
+        </div>
+        <button type="submit" class="btn btn-primary btn-lg">Explore Now</button>
+      </form>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ THINGS YOU NEED TO DO ============ -->
+    <section class="things section-grey" id="things">
+      <div class="container">
+        <div class="section-head">
+          <h2>Things you need <span class="accent">to do</span></h2>
+          <p>We ensure that you’ll embark on a perfectly planned, safe vacation at a price you can afford.</p>
+          <img src="images/planes-things.svg" alt="" class="deco deco-things">
+        </div>
+
+        <div class="features">
+          <article class="feature-card">
+            <img src="images/card-curve.svg" alt="" class="curve curve-orange">
+            <img src="images/icon-signup.svg" alt="" class="feature-icon">
+            <h3>Sign Up</h3>
+            <p>Completes all the work associated with planning and processing</p>
+          </article>
+          <article class="feature-card">
+            <img src="images/card-curve.svg" alt="" class="curve curve-blue">
+            <img src="images/icon-money.svg" alt="" class="feature-icon">
+            <h3>Worth of Money</h3>
+            <p>After successful access then book from exclusive deals &amp; pricing</p>
+          </article>
+          <article class="feature-card">
+            <img src="images/card-curve.svg" alt="" class="curve curve-orange">
+            <img src="images/icon-travel.svg" alt="" class="feature-icon">
+            <h3>Exciting Travel</h3>
+            <p>Start and explore a wide range of exciting travel experience.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXCLUSIVE DEALS ============ -->
+    <section class="deals" id="deals">
+      <div class="container">
+        <div class="section-head">
+          <h2>Exclusive <span class="accent">deals &amp; discounts</span></h2>
+          <p>Discover our fantastic early booking discounts &amp; start planning your journey.</p>
+        </div>
+
+        <div class="deal-grid">
+          <article class="deal-card">
+            <div class="deal-img">
+              <img src="images/deal1.jpg" alt="Madrid">
+              <a href="#" class="btn btn-primary book-btn">Book Now</a>
+            </div>
+            <div class="deal-body">
+              <div class="row"><h3>Madrid</h3><span class="rating"><img src="images/star.png" alt="">4.8</span></div>
+              <div class="row"><span class="place"><span class="pin"></span>Spain</span><span class="price"><del>$950</del><ins>$850</ins></span></div>
+            </div>
+          </article>
+          <article class="deal-card">
+            <div class="deal-img">
+              <img src="images/deal2.jpg" alt="Firenze">
+              <a href="#" class="btn btn-primary book-btn">Book Now</a>
+            </div>
+            <div class="deal-body">
+              <div class="row"><h3>Firenze</h3><span class="rating"><img src="images/star.png" alt="">4.5</span></div>
+              <div class="row"><span class="place"><span class="pin"></span>Italy</span><span class="price"><del>$850</del><ins>$750</ins></span></div>
+            </div>
+          </article>
+          <article class="deal-card">
+            <div class="deal-img">
+              <img src="images/deal3.jpg" alt="Paris">
+              <a href="#" class="btn btn-primary book-btn">Book Now</a>
+            </div>
+            <div class="deal-body">
+              <div class="row"><h3>Paris</h3><span class="rating"><img src="images/star.png" alt="">4.4</span></div>
+              <div class="row"><span class="place"><span class="pin"></span>France</span><span class="price"><del>$699</del><ins>$599</ins></span></div>
+            </div>
+          </article>
+          <article class="deal-card">
+            <div class="deal-img">
+              <img src="images/deal4.jpg" alt="London">
+              <a href="#" class="btn btn-primary book-btn">Book Now</a>
+            </div>
+            <div class="deal-body">
+              <div class="row"><h3>London</h3><span class="rating"><img src="images/star.png" alt="">4.8</span></div>
+              <div class="row"><span class="place"><span class="pin"></span>UK</span><span class="price"><del>$850</del><ins>$850</ins></span></div>
+            </div>
+          </article>
+        </div>
+
+        <div class="slider-btns center">
+          <button class="arrow" aria-label="Previous">&#8592;</button>
+          <button class="arrow active" aria-label="Next">&#8594;</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BEST VACATION PLAN ============ -->
+    <section class="vacation" id="vacation">
+      <div class="container">
+        <div class="section-head">
+          <h2>Best <span class="accent">vacation plan</span></h2>
+          <p>Plan your perfect vacation with our travel agency. Choose among hundreds of all-inclusive offers!</p>
+          <img src="images/palms.svg" alt="" class="deco deco-palms">
+        </div>
+
+        <div class="slider-btns right">
+          <button class="arrow" aria-label="Previous">&#8592;</button>
+          <button class="arrow active" aria-label="Next">&#8594;</button>
+        </div>
+
+        <div class="plan-grid">
+          <article class="plan-card">
+            <img src="images/plan1.jpg" alt="Rome, Italy">
+            <div class="plan-body">
+              <div class="row"><h3>Rome, Italty</h3><span class="plan-price">$5,42k</span></div>
+              <div class="row"><span class="trip"><span class="nav-arrow"></span>10 Days Trip</span><span class="rating"><img src="images/star.png" alt="">4.8</span></div>
+            </div>
+          </article>
+          <article class="plan-card">
+            <img src="images/plan2.jpg" alt="London, UK">
+            <div class="plan-body">
+              <div class="row"><h3>London,UK</h3><span class="plan-price">$2,42k</span></div>
+              <div class="row"><span class="trip"><span class="nav-arrow"></span>07 Days Trip</span><span class="rating"><img src="images/star.png" alt="">4.7</span></div>
+            </div>
+          </article>
+          <article class="plan-card">
+            <img src="images/plan3.jpg" alt="Osaka, Japan">
+            <div class="plan-body">
+              <div class="row"><h3>Osaka,Japan</h3><span class="plan-price">$5,42k</span></div>
+              <div class="row"><span class="trip"><span class="nav-arrow"></span>10 Days Trip</span><span class="rating"><img src="images/star.png" alt="">4.8</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIALS ============ -->
+    <section class="testimonials section-grey">
+      <div class="container testi-wrap">
+        <div class="testi-text">
+          <h2>What people say <span class="accent">about us.</span></h2>
+          <p>Our Clients send us bunch of smilies with our services and we love them.</p>
+          <div class="slider-btns">
+            <button class="arrow" aria-label="Previous">&#8592;</button>
+            <button class="arrow active" aria-label="Next">&#8594;</button>
+          </div>
+        </div>
+
+        <div class="testi-cards">
+          <img src="images/planes-people.svg" alt="" class="deco deco-people">
+          <div class="testi-card back">
+            <p>“On the Windows talking painted pasture yet its express parties use. Sure last upon he same as knew next. Of believed or diverted no.”</p>
+            <h4>Chris Thomas</h4>
+            <small>CEO of Red Button</small>
+          </div>
+          <div class="testi-card front">
+            <img src="images/avatar.jpg" alt="Mike taylor" class="avatar">
+            <p>“On the Windows talking painted pasture yet its express parties use. Sure last upon he same as knew next. Of believed or diverted no.”</p>
+            <h4>Mike taylor</h4>
+            <small>Lahore, Pakistan</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BLOG ============ -->
+    <section class="blog" id="blog">
+      <div class="container">
+        <div class="section-head">
+          <h2>Get update with <span class="accent">latest blog</span></h2>
+        </div>
+
+        <div class="blog-grid">
+          <article class="blog-card">
+            <img src="images/blog1.jpg" alt="Colourful buildings">
+            <h3>The Amazing Difference a Year of Travelling .</h3>
+            <time>July 27, 2021</time>
+          </article>
+          <article class="blog-card">
+            <img src="images/blog2.jpg" alt="Wooden pier with a gazebo">
+            <h3>Travel far enough, you meet yourself.</h3>
+            <time>July 27, 2021</time>
+          </article>
+          <article class="blog-card">
+            <img src="images/blog3.jpg" alt="Arched walkway">
+            <h3>How to Save Money While Visiting Africa .</h3>
+            <time>July 27, 2021</time>
+          </article>
+          <article class="blog-card">
+            <img src="images/blog4.jpg" alt="Red rock canyon">
+            <h3>Reflections on 5 Months of Travel: Time to Hang</h3>
+            <time>July 27, 2021</time>
+          </article>
+        </div>
+
+        <div class="dots"><span></span><span class="active"></span><span></span></div>
+      </div>
+    </section>
+
+    <!-- ============ SUBSCRIBE ============ -->
+    <section class="subscribe-wrap">
+      <div class="container">
+        <div class="subscribe">
+          <img src="images/subscribe-deco.svg" alt="" class="subscribe-deco">
+          <h2>Subscribe and get exclusive deals &amp; offer</h2>
+          <form class="subscribe-form" onsubmit="return false;">
+            <span class="mail-icon"></span>
+            <input type="email" placeholder="Enter your mail" aria-label="Email">
+            <button type="submit" class="btn btn-primary">Subscribe</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#" class="logo">Trabook <img src="images/logo-icon.svg" alt=""></a>
+          <p>Book your trip in minute, get full Control for much longer.</p>
+          <div class="social">
+            <a href="#" aria-label="Facebook"><img src="images/social-fb.svg" alt=""></a>
+            <a href="#" aria-label="Instagram" class="big"><img src="images/social-ig.svg" alt=""></a>
+            <a href="#" aria-label="Twitter"><img src="images/social-tw.svg" alt=""></a>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <div>
+            <h4>Company</h4>
+            <a href="#">About</a>
+            <a href="#">Careers</a>
+            <a href="#">Logistic</a>
+            <a href="#">Privacy &amp; Policy</a>
+          </div>
+          <div>
+            <h4>Contact</h4>
+            <a href="#">Help/FAQ</a>
+            <a href="#">Press</a>
+            <a href="#">Affilates</a>
+          </div>
+          <div>
+            <h4 class="more">More</h4>
+            <a href="#">Press Centre</a>
+            <a href="#">Our Blog</a>
+            <a href="#">Low fare tips</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>Copyright, Trabook 2022. All rights reserved.</span>
+        <a href="#">Terms &amp; Conditions</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
